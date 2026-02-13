@@ -2,6 +2,7 @@
 ## Retail Sales Annual Report 2022 - Excel Dashboard
 
 ##Project Overview 
+
 This project is an interactive Excel dashboard created using retail sales data for 2022.The dashboard provides insights into sales performance,customer demographics,
 order status,and sales channel.
 
