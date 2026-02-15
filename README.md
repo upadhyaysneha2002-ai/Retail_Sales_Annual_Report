@@ -6,6 +6,11 @@
 This project is an interactive Excel dashboard created using retail sales data for 2022.The dashboard provides insights into sales performance,customer demographics,
 order status,and sales channel.
 
+## Project Type
+
+This project was independently developed as a self-learning intitative to apply data cleaning,using filters and pivot tables and chart analysis,and dashboard creation 
+skills using Excel.
+
 ##Objective 
 
 To analyze retail sales data and identify:
